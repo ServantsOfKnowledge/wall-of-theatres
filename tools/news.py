@@ -2,7 +2,7 @@
 
     python3 tools/news.py <archives|galleries|museums|libraries|theatres> [out]
 
-The same file is in all four walls; SOURCES below picks the feeds for each. Runs daily in .github/workflows/news.yml.
+The same file is in all the walls; SOURCES below picks the feeds for each. Runs daily in .github/workflows/news.yml.
 A feed that fails is skipped, and items already collected are kept for 60 days, so one bad feed never empties the list.
 The Grand Wall of GLAM reads each wall's data/news.json and shows them together.
 """

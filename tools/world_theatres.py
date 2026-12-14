@@ -3,7 +3,7 @@
     python3 tools/world_theatres.py [out]
 
 Venues are items that are an instance of one of ROOTS or any of their subclasses. Wikidata is CC0.
-Runs weekly in GitHub Actions (.github/workflows/world-theatres.yml); the sandbox this was written in
+Runs weekly in GitHub Actions (.github/workflows/world-theatres.yml), and on every push that changes this file; the sandbox this was written in
 could not reach Wikidata, so the first run there is the first real test.
 """
 import json, re, sys, time, urllib.error, urllib.parse, urllib.request
