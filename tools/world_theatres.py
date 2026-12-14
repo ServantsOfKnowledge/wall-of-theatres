@@ -84,9 +84,18 @@ def main(out):
             print(f'WARNING: {r} is "{roots.get(r)}", not a {word}: skipped, fix ROOTS', file=sys.stderr); del ROOTS[r]
     assert len(ROOTS) >= 3, f'only {list(ROOTS)} roots are right'
     print('roots:', {r: roots[r] for r in ROOTS})
-    # Three subclass levels at most: the full P279* tree under these roots ran to tens of megabytes and timed out (first run, 2026-12-14).
-    classes = {qid(b['c']['value']): b.get('cLabel', {}).get('value', '') for b in sparql(
-        f'SELECT DISTINCT ?c ?cLabel WHERE {{ VALUES ?r {{ {" ".join("wd:" + r for r in ROOTS)} }} ?c wdt:P279?/wdt:P279?/wdt:P279? ?r . SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}')}
+    # Walk down three subclass levels, one cheap query per level and batch: a single wdt:P279* (or P279?/P279?/P279?) query
+    # under these roots ran to tens of megabytes or timed out (first runs, 2026-12-14).
+    classes, frontier = {r: roots[r] for r in ROOTS}, list(ROOTS)
+    for _ in range(3):
+        found = {}
+        for i in range(0, len(frontier), 200):
+            for b in sparql(f'''SELECT ?c ?cLabel WHERE {{ VALUES ?p {{ {' '.join('wd:' + c for c in frontier[i:i + 200])} }} ?c wdt:P279 ?p .
+              SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}'''):
+                c = qid(b['c']['value'])
+                if c not in classes:
+                    found[c] = b.get('cLabel', {}).get('value', '')
+        classes.update(found); frontier = list(found)
     classes = {c: label for c, label in classes.items() if not re.search(NOT_A_STAGE, label, re.I)}
     print(len(classes), 'classes')
     assert len(classes) < 5000, 'too many classes: the subclass tree has gone wrong, check the roots'
