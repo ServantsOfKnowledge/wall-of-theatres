@@ -1,1 +1,202 @@
-{}
+{
+"abbey": {
+"from": "https://www.abbeytheatre.ie/apple-touch-icon.png?v=20260611",
+"src": "assets/logos/abbey.png"
+},
+"apollo": {
+"from": "https://cdn.prod.website-files.com/66149f879619e045e04cf320/664477d940df8b7b25a4f3a1_apollo-webclip.svg",
+"src": "assets/logos/apollo.svg"
+},
+"bayreuth": {
+"from": "https://icons.duckduckgo.com/ip3/www.bayreuther-festspiele.de.ico",
+"src": "assets/logos/bayreuth.png"
+},
+"berliner-phil": {
+"from": "https://www.berliner-philharmoniker.de/apple-touch-icon.png",
+"src": "assets/logos/berliner-phil.png"
+},
+"cairo-opera": {
+"from": "https://www.cairoopera.org/assets/img/logo/favicon.ico",
+"src": "assets/logos/cairo-opera.ico"
+},
+"carnegie": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Carnegie_Hall_logo.png/330px-Carnegie_Hall_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/carnegie.png"
+},
+"castro": {
+"from": "https://thecastro.com/wp-content/uploads/sites/8/2025/10/cropped-The-Castro-Profile-Pic-300x300.jpg",
+"src": "assets/logos/castro.jpg"
+},
+"ccp": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/CulturalCenterPH.svg/330px-CulturalCenterPH.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/ccp.png"
+},
+"chalermkrung": {
+"from": "https://icons.duckduckgo.com/ip3/www.salachalermkrung.com.ico",
+"src": "assets/logos/chalermkrung.ico"
+},
+"civic-auckland": {
+"from": "https://www.aucklandlive.co.nz/static/apple-touch-icon.png",
+"src": "assets/logos/civic-auckland.png"
+},
+"colon": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Teatro_colon_bsas_logo.svg/330px-Teatro_colon_bsas_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/colon.png"
+},
+"comedie": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Com%C3%A9die-Fran%C3%A7aise_logo.svg/330px-Com%C3%A9die-Fran%C3%A7aise_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/comedie.png"
+},
+"concertgebouw": {
+"from": "https://www.concertgebouw.nl/favicons/apple-touch-icon.png",
+"src": "assets/logos/concertgebouw.png"
+},
+"disney-hall": {
+"from": "https://themes.baskercdn.com/files/f2da17ff-b5c9-4275-9b8c-1ac3e16a3e46/assets/favicon-phil-180x180.png?v=f2da17ff-b5c9-4275-9b8c-1ac3e16a3e46&c=5dcda97137a2d5dadba9b8c19e6314f9e6b0d9adfca0e14a0dcfadfcca250ad4",
+"src": "assets/logos/disney-hall.png"
+},
+"drottningholm": {
+"from": "https://images.squarespace-cdn.com/content/v1/69aa918fdcde170feff37a8d/89728156-9b2c-4851-a6fc-435a8a314f02/favicon.ico",
+"src": "assets/logos/drottningholm.png"
+},
+"elphi": {
+"from": "https://d3c80vss50ue25.cloudfront.net/static/images/favicons/favicon-180.eefc81e025b8.png",
+"src": "assets/logos/elphi.png"
+},
+"esplanade": {
+"from": "https://www.esplanade.com/apple-touch-icon-light.png",
+"src": "assets/logos/esplanade.png"
+},
+"garnier": {
+"from": "https://www.operadeparis.fr/apple-touch-icon.png",
+"src": "assets/logos/garnier.png"
+},
+"globe": {
+"from": "https://www.shakespearesglobe.com/themes/childtheme/assets/img/favicon/apple-touch-icon.png",
+"src": "assets/logos/globe.png"
+},
+"grand-rex": {
+"from": "https://www.legrandrex.com/images/favicon-apple.png?v=20261026-1",
+"src": "assets/logos/grand-rex.png"
+},
+"hollywood-bowl": {
+"from": "https://themes.baskercdn.com/files/771ae622-8c21-4785-af59-93a79395c22a/assets/favicon-bowl-180x180.png?v=771ae622-8c21-4785-af59-93a79395c22a&c=d17f8c5b79fd68926cedcf4601e91fd6bb4c2943a3a8a4d77464668e697ed081",
+"src": "assets/logos/hollywood-bowl.png"
+},
+"kabukiza": {
+"from": "https://icons.duckduckgo.com/ip3/www.kabuki-za.co.jp.ico",
+"src": "assets/logos/kabukiza.ico"
+},
+"kalakshetra": {
+"from": "https://kalkbuckmedi21.s3.ap-south-1.amazonaws.com/2023/10/cropped-favicon.png",
+"src": "assets/logos/kalakshetra.png"
+},
+"kalamandalam": {
+"from": "https://kalamandalam.ac.in/wp-content/uploads/2024/12/kalamandalam-about-logo.png",
+"src": "assets/logos/kalamandalam.png"
+},
+"liceu": {
+"from": "https://www.liceubarcelona.cat/apple-touch-icon.png",
+"src": "assets/logos/liceu.png"
+},
+"mariinsky": {
+"from": "https://www.mariinsky.ru/favicon.ico",
+"src": "assets/logos/mariinsky.ico"
+},
+"met-opera": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Metropolitan_Opera_logo_stacked.svg/330px-Metropolitan_Opera_logo_stacked.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/met-opera.png"
+},
+"music-academy": {
+"from": "https://musicacademymadras.in/wp-content/uploads/2025/09/cropped-download-180x180.jpeg",
+"src": "assets/logos/music-academy.jpg"
+},
+"musikverein": {
+"from": "https://musikverein.at/wp-content/uploads/2025/08/cropped-Groser-Saal_c-Wolf-Dieter-Grabner-180x180.webp?x15323",
+"src": "assets/logos/musikverein.webp"
+},
+"ncpa": {
+"from": "https://www.ncpamumbai.com/wp-content/uploads/2020/04/ncpa-favicon-black.jpg",
+"src": "assets/logos/ncpa.jpg"
+},
+"noh": {
+"from": "https://www.ntj.jac.go.jp/assets/images/shared/apple-touch-icon.png",
+"src": "assets/logos/noh.png"
+},
+"nt-london": {
+"from": "https://www.nationaltheatre.org.uk/static/apple-touch-icon.png",
+"src": "assets/logos/nt-london.png"
+},
+"olimpico": {
+"from": "https://icons.duckduckgo.com/ip3/www.teatroolimpico.vicenza.it.ico",
+"src": "assets/logos/olimpico.ico"
+},
+"opry": {
+"from": "https://www.opry.com/favicon.ico",
+"src": "assets/logos/opry.ico"
+},
+"philharmonie-paris": {
+"from": "https://philharmoniedeparis.fr/themes/custom/pdp_theme/favicon.ico",
+"src": "assets/logos/philharmonie-paris.ico"
+},
+"prithvi": {
+"from": "https://in.bmscdn.com/webin/prithvi/favicon.png",
+"src": "assets/logos/prithvi.png"
+},
+"rah": {
+"from": "https://icons.duckduckgo.com/ip3/www.royalalberthall.com.ico",
+"src": "assets/logos/rah.png"
+},
+"ranga-shankara": {
+"from": "https://rangashankara.org/wp-content/uploads/2024/09/cropped-Logo-180x180.png",
+"src": "assets/logos/ranga-shankara.png"
+},
+"rangayana": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Rangayana_logo.png/330px-Rangayana_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/rangayana.png"
+},
+"red-rocks": {
+"from": "https://assets.redrocksonline.com/wp-content/uploads/2024/04/11122759/cropped-red-rocks-mountains-only-square-180x180.png",
+"src": "assets/logos/red-rocks.png"
+},
+"rst": {
+"from": "https://icons.duckduckgo.com/ip3/www.rsc.org.uk.ico",
+"src": "assets/logos/rst.ico"
+},
+"sac": {
+"from": "https://www.sac.or.kr/favicon.ico",
+"src": "assets/logos/sac.ico"
+},
+"scala": {
+"from": "https://www.teatroallascala.org/includes/v23/icons/apple-touch-icon.png",
+"src": "assets/logos/scala.png"
+},
+"soh": {
+"from": "https://www.sydneyoperahouse.com/sites/default/files/favicons/apple-touch-icon.png?tq09d7",
+"src": "assets/logos/soh.png"
+},
+"staatsoper": {
+"from": "https://www.wiener-staatsoper.at/_assets/910bee06d528491db7b4da31de9d67ca/Icons/Favicon/apple-touch-icon.png",
+"src": "assets/logos/staatsoper.png"
+},
+"stratford": {
+"from": "https://upload.wikimedia.org/wikipedia/commons/8/89/Stratford_Festival_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+"src": "assets/logos/stratford.png"
+},
+"suntory": {
+"from": "https://icons.duckduckgo.com/ip3/www.suntory.com.ico",
+"src": "assets/logos/suntory.ico"
+},
+"tuschinski": {
+"from": "https://icons.duckduckgo.com/ip3/www.pathe.nl.ico",
+"src": "assets/logos/tuschinski.png"
+},
+"verona": {
+"from": "https://www.arena.it/site/templates/res/favicons/apple-touch-icon.png",
+"src": "assets/logos/verona.png"
+},
+"xiqu": {
+"from": "https://icons.duckduckgo.com/ip3/www.westkowloon.hk.ico",
+"src": "assets/logos/xiqu.png"
+}
+}
