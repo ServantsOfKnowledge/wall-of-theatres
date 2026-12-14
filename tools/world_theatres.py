@@ -84,9 +84,12 @@ def main(out):
             print(f'WARNING: {r} is "{roots.get(r)}", not a {word}: skipped, fix ROOTS', file=sys.stderr); del ROOTS[r]
     assert len(ROOTS) >= 3, f'only {list(ROOTS)} roots are right'
     print('roots:', {r: roots[r] for r in ROOTS})
+    # Three subclass levels at most: the full P279* tree under these roots ran to tens of megabytes and timed out (first run, 2026-12-14).
     classes = {qid(b['c']['value']): b.get('cLabel', {}).get('value', '') for b in sparql(
-        f'SELECT DISTINCT ?c ?cLabel WHERE {{ VALUES ?r {{ {" ".join("wd:" + r for r in ROOTS)} }} ?c wdt:P279* ?r . SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}')}
+        f'SELECT DISTINCT ?c ?cLabel WHERE {{ VALUES ?r {{ {" ".join("wd:" + r for r in ROOTS)} }} ?c wdt:P279?/wdt:P279?/wdt:P279? ?r . SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}')}
     classes = {c: label for c, label in classes.items() if not re.search(NOT_A_STAGE, label, re.I)}
+    print(len(classes), 'classes')
+    assert len(classes) < 5000, 'too many classes: the subclass tree has gone wrong, check the roots'
     seen = {}
     # Specific classes first, so a venue that is both "opera house" and "theatre" gets the more useful kind;
     # the roots hold the most items, so each gets a query of its own at the end.
