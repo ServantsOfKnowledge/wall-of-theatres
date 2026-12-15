@@ -4,7 +4,7 @@
 
 **The world's theatres, opera houses, concert halls, cinemas and traditional stages on one map and one wall, with their festivals, cheap seats, tours and streams.**
 
-It is a sister of **[Wall of Archives](https://servantsofknowledge.github.io/wall-of-archives/)**, **[Wall of Galleries](https://servantsofknowledge.github.io/wall-of-galleries/)**, **[Wall of Museums](https://servantsofknowledge.github.io/wall-of-museums/)** and **[Wall of Libraries](https://servantsofknowledge.github.io/wall-of-libraries/)**, and is built the same way: one static site, no account, no ads, works offline after the first visit. A free project of [Servants of Knowledge](https://servantsofknowledge.in/).
+It is a sister of **[Wall of Archives](https://servantsofknowledge.github.io/wall-of-archives/)**, **[Wall of Galleries](https://servantsofknowledge.github.io/wall-of-galleries/)**, **[Wall of Museums](https://servantsofknowledge.github.io/wall-of-museums/)** and **[Wall of Libraries](https://servantsofknowledge.github.io/wall-of-libraries/)**, and is built the same way: one static site, no account, no ads, works offline after the first visit. A project of [Servants of Knowledge](https://servantsofknowledge.in/).
 
 ## What you can do with it
 
