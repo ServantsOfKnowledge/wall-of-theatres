@@ -12,7 +12,7 @@
 "src": "assets/logos/bayreuth.png"
 },
 "berliner-phil": {
-"from": "https://www.berliner-philharmoniker.de/apple-touch-icon.png",
+"from": "https://icons.duckduckgo.com/ip3/www.berliner-philharmoniker.de.ico",
 "src": "assets/logos/berliner-phil.png"
 },
 "cairo-opera": {
@@ -52,7 +52,7 @@
 "src": "assets/logos/concertgebouw.png"
 },
 "disney-hall": {
-"from": "https://themes.baskercdn.com/files/f2da17ff-b5c9-4275-9b8c-1ac3e16a3e46/assets/favicon-phil-180x180.png?v=f2da17ff-b5c9-4275-9b8c-1ac3e16a3e46&c=5dcda97137a2d5dadba9b8c19e6314f9e6b0d9adfca0e14a0dcfadfcca250ad4",
+"from": "https://themes.baskercdn.com/files/83471e47-9271-42c8-875b-181175bdb2a4/assets/favicon-phil-180x180.png?v=83471e47-9271-42c8-875b-181175bdb2a4&c=1b4960045a245e7f641ca041e43c303ca3c1e5429b2a908f1a4e4b2e2c241c7a",
 "src": "assets/logos/disney-hall.png"
 },
 "drottningholm": {
@@ -80,7 +80,7 @@
 "src": "assets/logos/grand-rex.png"
 },
 "hollywood-bowl": {
-"from": "https://themes.baskercdn.com/files/771ae622-8c21-4785-af59-93a79395c22a/assets/favicon-bowl-180x180.png?v=771ae622-8c21-4785-af59-93a79395c22a&c=d17f8c5b79fd68926cedcf4601e91fd6bb4c2943a3a8a4d77464668e697ed081",
+"from": "https://themes.baskercdn.com/files/41789d9a-6526-4b0b-a730-c96ac0025a58/assets/favicon-bowl-180x180.png?v=41789d9a-6526-4b0b-a730-c96ac0025a58&c=fd3ccc6adb978c8a458cd16c66e2a409dd6e52740909835efa9b35db023945ce",
 "src": "assets/logos/hollywood-bowl.png"
 },
 "kabukiza": {
@@ -112,7 +112,7 @@
 "src": "assets/logos/music-academy.jpg"
 },
 "musikverein": {
-"from": "https://musikverein.at/wp-content/uploads/2025/08/cropped-Groser-Saal_c-Wolf-Dieter-Grabner-180x180.webp?x15323",
+"from": "https://musikverein.at/wp-content/uploads/2025/08/cropped-Groser-Saal_c-Wolf-Dieter-Grabner-180x180.webp?x80457",
 "src": "assets/logos/musikverein.webp"
 },
 "ncpa": {
@@ -132,7 +132,7 @@
 "src": "assets/logos/olimpico.ico"
 },
 "opry": {
-"from": "https://www.opry.com/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.opry.com.ico",
 "src": "assets/logos/opry.ico"
 },
 "philharmonie-paris": {
@@ -172,7 +172,7 @@
 "src": "assets/logos/scala.png"
 },
 "soh": {
-"from": "https://www.sydneyoperahouse.com/sites/default/files/favicons/apple-touch-icon.png?tq09d7",
+"from": "https://www.sydneyoperahouse.com/sites/default/files/favicons/apple-touch-icon.png?tq82jd",
 "src": "assets/logos/soh.png"
 },
 "staatsoper": {
