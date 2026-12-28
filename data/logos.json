@@ -12,8 +12,8 @@
 "src": "assets/logos/bayreuth.png"
 },
 "berliner-phil": {
-"from": "https://icons.duckduckgo.com/ip3/www.berliner-philharmoniker.de.ico",
-"src": "assets/logos/berliner-phil.png"
+"from": "https://www.berliner-philharmoniker.de/favicon.ico",
+"src": "assets/logos/berliner-phil.ico"
 },
 "cairo-opera": {
 "from": "https://www.cairoopera.org/assets/img/logo/favicon.ico",
@@ -84,7 +84,7 @@
 "src": "assets/logos/hollywood-bowl.png"
 },
 "kabukiza": {
-"from": "https://icons.duckduckgo.com/ip3/www.kabuki-za.co.jp.ico",
+"from": "https://www.kabuki-za.co.jp/favicon.ico",
 "src": "assets/logos/kabukiza.ico"
 },
 "kalakshetra": {
@@ -112,7 +112,7 @@
 "src": "assets/logos/music-academy.jpg"
 },
 "musikverein": {
-"from": "https://musikverein.at/wp-content/uploads/2025/08/cropped-Groser-Saal_c-Wolf-Dieter-Grabner-180x180.webp?x80457",
+"from": "https://musikverein.at/wp-content/uploads/2025/08/cropped-Groser-Saal_c-Wolf-Dieter-Grabner-180x180.webp",
 "src": "assets/logos/musikverein.webp"
 },
 "ncpa": {
@@ -140,7 +140,7 @@
 "src": "assets/logos/philharmonie-paris.ico"
 },
 "prithvi": {
-"from": "https://in.bmscdn.com/webin/prithvi/favicon.png",
+"from": "https://icons.duckduckgo.com/ip3/prithvitheatre.org.ico",
 "src": "assets/logos/prithvi.png"
 },
 "rah": {
@@ -172,7 +172,7 @@
 "src": "assets/logos/scala.png"
 },
 "soh": {
-"from": "https://www.sydneyoperahouse.com/sites/default/files/favicons/apple-touch-icon.png?tq82jd",
+"from": "https://www.sydneyoperahouse.com/sites/default/files/favicons/apple-touch-icon.png?tqizzw",
 "src": "assets/logos/soh.png"
 },
 "staatsoper": {
